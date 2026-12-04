@@ -1,1 +1,1 @@
-{"status": "claimed", "date_beijing": "2026-12-04", "run_id": "47242695941", "body_sha256": "508fddaa4fbb312c7c5efdad3a994186629ed3e852a04dd6919c49a7bd9a4930", "report": "reports/2026-12-04/47242695941.md"}
+{"status": "accepted", "date_beijing": "2026-12-04", "run_id": "47242695941", "body_sha256": "508fddaa4fbb312c7c5efdad3a994186629ed3e852a04dd6919c49a7bd9a4930", "report": "reports/2026-12-04/47242695941.md", "response_code": 200}
